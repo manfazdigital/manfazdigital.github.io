@@ -1,5 +1,5 @@
 // ISI DI SINI. Bagian kontak mengikuti dua baris ini.
-const WHATSAPP = '6285166490166'; // format 62..., tanpa spasi atau tanda plus
+const WHATSAPP = '6282136819407'; // format 62..., tanpa spasi atau tanda plus
 const EMAIL = 'manfazdigital@gmail.com';
 
 const $ = (s) => document.querySelector(s);
